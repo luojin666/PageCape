@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e1f3ff">
+<title>PageCape 阅岬 · Mac 多格式文件阅读器</title>
+<meta name="description" content="免费的 Mac 本地阅读器。在同一窗口对照文档和数据，快速预览整个文件夹。支持 PDF、Markdown、JSON、Office、EPUB、图片和压缩包等。">
+<meta property="og:title" content="PageCape 阅岬 · 一扇窗口，读遍整个文件夹">
+<meta property="og:image" content="https://luojin666.github.io/PageCape/assets/cape.jpg">
+<link rel="icon" href="assets/pagecape.png">
+<link rel="canonical" href="https://luojin666.github.io/PageCape/">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<main id="main">
+<section class="stage" aria-label="PageCape 阅读器">
+<div class="seascape" aria-hidden="true"></div>
+<header class="wrap">
+<a class="brand" href="./"><img src="assets/pagecape.png" width="52" height="52" alt="">PageCape<span>阅岬</span></a>
+<nav aria-label="主导航"><a href="#scenes">阅读实景</a><a href="#formats">支持格式</a><a href="#questions">常见问题</a><a class="hub" href="https://github.com/luojin666/PageCape">GitHub <span aria-hidden="true">↗</span></a></nav>
+</header>
+<div class="intro wrap">
+<h1>一扇窗口<span>，</span><br>读遍整个文件夹</h1>
+<p>把文件夹拖进 Mac 上的阅岬。<br>左边读报告，右边核对表格和原始数据。</p>
+<div class="calls">
+<a class="primary" id="release" href="#availability">查看发布进度 <span aria-hidden="true">↓</span></a>
+<a href="#scenes">看看怎么读 <span aria-hidden="true">›</span></a>
+</div>
+<p class="req">免费使用　·　macOS 15 及以上　·　Apple 芯片与 Intel</p>
+</div>
+<div id="scenes" class="scenes">
+<div class="switches" role="group" aria-label="选择应用截图">
+<button data-scene="reference" aria-pressed="true">分栏对照</button>
+<button data-scene="overview" aria-pressed="false">文件总览</button>
+<button data-scene="epub" aria-pressed="false">电子书</button>
+<button data-scene="ocr" aria-pressed="false">文字识别</button>
+<button data-scene="night" aria-pressed="false">深色阅读</button>
+</div>
+<figure>
+<a class="screen" href="assets/reference.png" aria-label="放大当前阅读截图"><img src="assets/reference.png" width="1280" height="800" alt="左栏的海岸观察手记引用了右栏的 JSON 观测记录，原文第 13 至 19 行已高亮" fetchpriority="high"><span aria-hidden="true">⤢</span></a>
+<figcaption aria-live="polite"><strong>从结论跳回原文</strong><span>点一下报告里的本地引用，右栏就会打开对应文件，标出引用的行。</span></figcaption>
+</figure>
+</div>
+</section>
+<section class="wrap pair" id="formats">
+<div class="eyeline"><h2>能读哪些文件？</h2>
+<p>查一查扩展名，看看打开后能做什么。</p>
+<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><input id="filter" type="search" placeholder="试试 .xlsx 或 PDF" aria-label="查找文件格式" autocomplete="off" spellcheck="false"></label>
+</div>
+<div class="rows">
+<dl>
+<div data-keys="docx word pptx ppt powerpoint pdf 文档 幻灯片 演示文稿"><dt>PDF、DOCX、PPTX</dt><dd>PDF 支持双页阅读和书签。Word 可切换内容和系统版式，幻灯片可查看文字和备注。版式还原受字体和文件结构影响。</dd></div>
+<div data-keys="md markdown txt text json jsonl ndjson log 源码 文本 代码 日志"><dt>Markdown、JSON、文本与代码</dt><dd>跟随文档内的相对链接，按行号定位，在树形和源码间切换。长日志可逐行查看。</dd></div>
+<div data-keys="csv tsv xlsx excel 表格 工作簿"><dt>CSV、TSV、XLSX</dt><dd>筛选、排序、切换工作表和复制单元格。大文本表格可分页查看，排序和筛选限于当前页。不会运行宏或重算公式。</dd></div>
+<div data-keys="epub cbz zip jar whl 电子书 漫画 压缩包"><dt>EPUB、CBZ、ZIP</dt><dd>按章节读电子书，按顺序翻漫画，直接查看压缩包目录。加密文件和受数字版权保护的内容可能无法打开。</dd></div>
+<div data-keys="png jpg jpeg heic tiff tif gif 图片 图像 动图 ocr 识别"><dt>图片、多页 TIFF、GIF</dt><dd>缩放、旋转、逐帧查看动图。在支持的图片中用 Mac 本机识别文字，方便选取和复制。</dd></div>
+<div data-keys="html htm plist 说明 网页 属性列表"><dt>HTML、Plist</dt><dd>在源码和静态网页间切换，或按层级查看属性列表。</dd></div>
+</dl>
+<p id="noresult" role="status" hidden>没有找到对应的格式。<a href="https://github.com/luojin666/PageCape/issues/new/choose">告诉我们你想读什么</a>。</p>
+</div>
+</section>
+<section class="faq"><div class="wrap pair" id="questions">
+<div><h2>使用与下载</h2><p>关于安装、更新和文件隐私。</p></div>
+<div class="answers">
+<details id="availability" open><summary>在哪里下载？</summary><div id="release-info"><p>首个公开安装包正在准备中。完成 Apple 签名和公证后，会在这里和 <a href="https://github.com/luojin666/PageCape/releases">GitHub Releases</a> 同步提供免费下载。</p><p>在 GitHub 仓库选择 Watch → Custom → Releases，可以收到版本发布通知。</p></div></details>
+<details><summary>怎样同时看很多文件？</summary><p>把文件或文件夹拖进窗口，按 <kbd>⇧⌘O</kbd> 打开文件总览。输入文件名或目录筛选，按方向键选择、空格预览、回车打开。长文件名最多显示两行，悬停可看完整路径。</p></details>
+<details><summary>一键清空会删除原件吗？</summary><p>不会。清空会关闭本窗口所有文件标签，包含置顶、锁定和筛选隐藏的文件。按 <kbd>⇧⌘T</kbd> 可撤销最近一次总览关闭。磁盘原件和其他窗口保持不变。</p></details>
+<details id="privacy"><summary>文件和阅读记录存在哪里？</summary><p>阅岬用只读方式打开本地文件。查看文档和识别图片文字都在 Mac 上进行，无需注册。最近文件、阅读进度和书签保存在本机，可在设置中管理。首次从旧的本地预览版升级时，会沿用已有的阅读偏好和允许保存的记录。</p><p>正式版默认每天向 GitHub 检查一次更新，可在「检查更新」中关闭。检查不上传你的文件或阅读记录。访问网页、云盘文件及系统预览时，相应服务可能联网。</p><p>官网由 GitHub Pages 托管，不嵌入第三方统计。访问网站、获取更新时，GitHub 会收到正常网络请求信息，适用其<a href="https://docs.github.com/zh/site-policy/privacy-policies/github-general-privacy-statement">隐私声明</a>。</p></details>
+<details><summary>有文件打不开，怎么反馈？</summary><p>请在 <a href="https://github.com/luojin666/PageCape/issues/new/choose">GitHub 提交问题</a>，说明系统版本、文件类型和复现步骤。讨论公开可见，请移除私人路径、账户信息和文档正文，尽量使用合成样例。</p></details>
+</div></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#main"><img width="42" height="42" alt="" src="assets/pagecape.png">PageCape<span>阅岬</span></a><nav aria-label="页尾"><a href="#privacy">隐私</a><a href="https://github.com/luojin666/PageCape/releases">版本发布</a><a href="https://github.com/luojin666/PageCape/issues/new/choose">反馈问题 ↗</a></nav></footer>
+<dialog aria-label="阅读画面大图"><form method="dialog"><button aria-label="关闭大图">×</button></form><img alt=""><a target="_blank" rel="noopener" href="assets/reference.png">打开原图 ↗</a></dialog>
+</body></html>
