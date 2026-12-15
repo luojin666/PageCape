@@ -11,7 +11,11 @@
   <a href="https://github.com/luojin666/PageCape/issues">参与反馈</a>
 </p>
 
-> **首个正式安装包正在准备中，暂未开放下载。** 我们不分发临时签名版本。安装包通过 Apple 公证后，将在 GitHub Releases 发布。
+**[下载 PageCape 4.2.0 通用版 ZIP](https://github.com/luojin666/PageCape/releases/download/v4.2.0/PageCape-4.2.0-8-universal.zip)** · [SHA-256 校验文件](https://github.com/luojin666/PageCape/releases/download/v4.2.0/PageCape-4.2.0-8-universal.zip.sha256) · [版本说明](https://github.com/luojin666/PageCape/releases/tag/v4.2.0)
+
+支持 Apple 芯片和 Intel Mac。解压后把 PageCape 拖入「应用程序」。压缩包内的应用已使用 Developer ID 签名并通过 Apple 公证。
+
+4.2.0 首发提供 ZIP。应用内更新需要 DMG，因此「检查更新」可能提示没有适用的安装包。你可以正常阅读，无需重装。请到 [GitHub Releases](https://github.com/luojin666/PageCape/releases) 查看最新版本。
 
 ![左侧阅读海岸观察手记，右侧高亮对应的 JSON 观测记录](docs/assets/reference.png)
 
