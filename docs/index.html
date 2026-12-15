@@ -4,14 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#e1f3ff">
-<title>PageCape 阅岬 · Mac 多格式文件阅读器</title>
-<meta name="description" content="免费的 Mac 本地阅读器。在同一窗口对照文档和数据，快速预览整个文件夹。支持 PDF、Markdown、JSON、Office、EPUB、图片和压缩包等。">
-<meta property="og:title" content="PageCape 阅岬 · 一扇窗口，读遍整个文件夹">
+<title>PageCape 阅岬 · Mac 上的全能文件阅读器</title>
+<meta name="description" content="PageCape 阅岬 · 免费的 Mac 文件阅读器。用一个应用阅读 PDF、Word、Excel、PPT、Markdown 和电子书，预览图片、代码与压缩包，还能播放本地音视频。">
+<meta property="og:title" content="PageCape 阅岬 · 一个应用，读遍常用文件">
+<meta property="og:description" content="PageCape 阅岬 · 免费的 Mac 文件阅读器。用一个应用阅读 PDF、Word、Excel、PPT、Markdown 和电子书，预览图片、代码与压缩包，还能播放本地音视频。">
 <meta property="og:image" content="https://luojin666.github.io/PageCape/assets/cape.jpg">
 <link rel="icon" href="assets/pagecape.png">
 <link rel="canonical" href="https://luojin666.github.io/PageCape/">
 <link rel="stylesheet" href="site.css">
-<script defer src="site.js"></script>
+<script defer src="site.js?v=420-2"></script>
 </head>
 <body>
 <a href="#main" class="skip">跳到正文</a>
@@ -23,41 +24,44 @@
 <nav aria-label="主导航"><a href="#scenes">阅读实景</a><a href="#formats">支持格式</a><a href="#questions">常见问题</a><a class="hub" href="https://github.com/luojin666/PageCape">GitHub <span aria-hidden="true">↗</span></a></nav>
 </header>
 <div class="intro wrap">
-<h1>一扇窗口<span>，</span><br>读遍整个文件夹</h1>
-<p>把文件夹拖进 Mac 上的阅岬。<br>左边读报告，右边核对表格和原始数据。</p>
+<h1>一个应用<span>，</span><br>读遍常用文件</h1>
+<p>在 Mac 上读文档、查表格、翻电子书。<br>图片、代码和压缩包，也能直接预览。</p>
 <div class="calls">
 <a class="primary" id="release" href="https://github.com/luojin666/PageCape/releases/download/v4.2.0/PageCape-4.2.0-8-universal.zip">免费下载 ZIP <span aria-hidden="true">↓</span></a>
-<a href="#scenes">看看怎么读 <span aria-hidden="true">›</span></a>
+<a href="#formats">查看支持格式 <span aria-hidden="true">›</span></a>
 </div>
 <p class="req">v4.2.0　·　macOS 15 及以上　·　Apple 芯片与 Intel</p>
 </div>
 <div id="scenes" class="scenes">
 <div class="switches" role="group" aria-label="选择应用截图">
-<button data-scene="reference" aria-pressed="true">分栏对照</button>
-<button data-scene="overview" aria-pressed="false">文件总览</button>
+<button data-scene="overview" aria-pressed="true">文件总览</button>
 <button data-scene="epub" aria-pressed="false">电子书</button>
 <button data-scene="ocr" aria-pressed="false">文字识别</button>
+<button data-scene="reference" aria-pressed="false">文档与数据</button>
 <button data-scene="night" aria-pressed="false">深色阅读</button>
 </div>
 <figure>
-<a class="screen" href="assets/reference.png" aria-label="放大当前阅读截图"><img src="assets/reference.png" width="1280" height="800" alt="左栏的海岸观察手记引用了右栏的 JSON 观测记录，原文第 13 至 19 行已高亮" fetchpriority="high"><span aria-hidden="true">⤢</span></a>
-<figcaption aria-live="polite"><strong>从结论跳回原文</strong><span>点一下报告里的本地引用，右栏就会打开对应文件，标出引用的行。</span></figcaption>
+<a class="screen" href="assets/overview.png" aria-label="放大当前阅读截图"><img src="assets/overview.png" width="1280" height="800" alt="阅岬的文件总览中打开了 53 份文件，包括 Markdown 简报、CSV 表格、JSON 数据和文本日志" fetchpriority="high"><span aria-hidden="true">⤢</span></a>
+<figcaption aria-live="polite"><strong>不同格式，一起打开</strong><span>把文件夹拖进阅岬，选中文件按空格预览。用方向键换一份，按回车打开。</span></figcaption>
 </figure>
 </div>
 </section>
 <section class="wrap pair" id="formats">
 <div class="eyeline"><h2>能读哪些文件？</h2>
 <p>查一查扩展名，看看打开后能做什么。</p>
-<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><input id="filter" type="search" placeholder="试试 .xlsx 或 PDF" aria-label="查找文件格式" autocomplete="off" spellcheck="false"></label>
+<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><input id="filter" type="search" placeholder="试试 PDF、Excel 或 .epub" aria-label="查找文件格式" autocomplete="off" spellcheck="false"></label>
 </div>
 <div class="rows">
 <dl>
-<div data-keys="docx word pptx ppt powerpoint pdf 文档 幻灯片 演示文稿"><dt>PDF、DOCX、PPTX</dt><dd>PDF 支持双页阅读和书签。Word 可切换内容和系统版式，幻灯片可查看文字和备注。版式还原受字体和文件结构影响。</dd></div>
-<div data-keys="md markdown txt text json jsonl ndjson log 源码 文本 代码 日志"><dt>Markdown、JSON、文本与代码</dt><dd>跟随文档内的相对链接，按行号定位，在树形和源码间切换。长日志可逐行查看。</dd></div>
-<div data-keys="csv tsv xlsx excel 表格 工作簿"><dt>CSV、TSV、XLSX</dt><dd>筛选、排序、切换工作表和复制单元格。大文本表格可分页查看，排序和筛选限于当前页。不会运行宏或重算公式。</dd></div>
-<div data-keys="epub cbz zip jar whl 电子书 漫画 压缩包"><dt>EPUB、CBZ、ZIP</dt><dd>按章节读电子书，按顺序翻漫画，直接查看压缩包目录。加密文件和受数字版权保护的内容可能无法打开。</dd></div>
-<div data-keys="png jpg jpeg heic tiff tif gif 图片 图像 动图 ocr 识别"><dt>图片、多页 TIFF、GIF</dt><dd>缩放、旋转、逐帧查看动图。在支持的图片中用 Mac 本机识别文字，方便选取和复制。</dd></div>
-<div data-keys="html htm plist 说明 网页 属性列表"><dt>HTML、Plist</dt><dd>在源码和静态网页间切换，或按层级查看属性列表。</dd></div>
+<div data-keys="docx word pptx ppsx powerpoint pdf office 文档 报告 幻灯片 演示文稿"><dt>PDF、Word 与 PowerPoint</dt><dd>PDF 可单页或双页阅读，也能添加书签。读 DOCX 时可切换正文和原版式，查看 PPTX 时还能读演讲者备注。版式还原受字体和文件结构影响。</dd></div>
+<div data-keys="csv tsv xlsx excel office 表格 工作簿 数据"><dt>Excel、CSV 与 TSV</dt><dd>在 XLSX 工作簿中切换工作表，筛选、排序或复制单元格。大表格可分页查看，排序和筛选仅作用于当前页。阅岬不会运行宏或重算公式。</dd></div>
+<div data-keys="epub cbz 电子书 漫画 阅读 书籍"><dt>EPUB 电子书与 CBZ 漫画</dt><dd>按目录选章节，调大字号，搜索全书或添加书签。漫画按图片顺序翻页。受版权保护的加密内容可能无法打开。</dd></div>
+<div data-keys="png jpg jpeg heic tiff tif gif webp apng 图片 照片 图像 动图 ocr 识别 识字"><dt>照片、动图与扫描件</dt><dd>放大、旋转图片，逐帧查看 GIF，逐页翻阅多页 TIFF。遇到扫描件，可以在 Mac 上识别并复制图片里的文字。</dd></div>
+<div data-keys="md markdown txt text 文本 笔记 源码 代码 swift py js ts yaml yml xml 日志 log"><dt>Markdown、文本与代码</dt><dd>阅读排版后的 Markdown，或切到源码查看原文。代码可按行查找，长日志可分段读取。</dd></div>
+<div data-keys="json jsonl ndjson plist html htm 网页 数据 属性列表"><dt>JSON、JSONL、Plist 与 HTML</dt><dd>按层级展开 JSON 和属性列表，逐条阅读 JSONL 记录。HTML 可查看源码，较小的网页也能以静态版式预览。</dd></div>
+<div data-keys="zip jar whl 压缩包 归档"><dt>ZIP、JAR 与 WHL 压缩包</dt><dd>不用解压就能浏览目录、筛选文件名，预览其中支持的文件。加密或过大的文件可能无法预览。</dd></div>
+<div data-keys="mp4 mov m4a mp3 wav 音频 视频 播放 音视频"><dt>本地音频与视频</dt><dd>在窗口里播放 MP4、MOV、MP3 等文件，查看时长、调整速度。能否播放取决于 macOS 对文件编码的支持。</dd></div>
+<div data-keys="pages numbers key keynote iwork doc xls ppt rtf rtfd 富文本 快速查看"><dt>iWork、旧版 Office 与富文本</dt><dd>Pages、Numbers、Keynote 和部分旧版文档通过 macOS 快速查看预览，显示效果取决于系统和已安装的预览扩展。</dd></div>
 </dl>
 <p id="noresult" role="status" hidden>没有找到对应的格式。<a href="https://github.com/luojin666/PageCape/issues/new/choose">告诉我们你想读什么</a>。</p>
 </div>
@@ -73,5 +77,5 @@
 </div></div></section>
 </main>
 <footer class="wrap"><a class="brand" href="#main"><img width="42" height="42" alt="" src="assets/pagecape.png">PageCape<span>阅岬</span></a><nav aria-label="页尾"><a href="#privacy">隐私</a><a href="https://github.com/luojin666/PageCape/releases">版本发布</a><a href="https://github.com/luojin666/PageCape/issues/new/choose">反馈问题 ↗</a></nav></footer>
-<dialog aria-label="阅读画面大图"><form method="dialog"><button aria-label="关闭大图">×</button></form><img alt=""><a target="_blank" rel="noopener" href="assets/reference.png">打开原图 ↗</a></dialog>
+<dialog aria-label="阅读画面大图"><form method="dialog"><button aria-label="关闭大图">×</button></form><img alt=""><a target="_blank" rel="noopener" href="assets/overview.png">打开原图 ↗</a></dialog>
 </body></html>

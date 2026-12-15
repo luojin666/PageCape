@@ -1,10 +1,10 @@
 'use strict';
 const views = {
-  reference:['从结论跳回原文','点一下报告里的本地引用，右栏就会打开对应文件，标出引用的行。','左栏的海岸观察手记引用了右栏的 JSON 观测记录，原文第 13 至 19 行已高亮'],
-  overview:['几十个文件，一眼找到','按 ⇧⌘O 打开总览，输入文件名或目录。方向键选择，按空格快速预览。','按五列排列的 53 份观测文件，重名文件标出了所在目录'],
-  epub:['读到哪一章，记到哪一章','在章节间跳转，按 ⌘B 加书签。再打开同一本书，可以从上次的位置接着读。','图文 EPUB 电子书的章节与跨河插画'],
+  overview:['不同格式，一起打开','把文件夹拖进阅岬，选中文件按空格预览。用方向键换一份，按回车打开。','阅岬的文件总览中打开了 53 份文件，包括 Markdown 简报、CSV 表格、JSON 数据和文本日志'],
+  reference:['文档和数据，并排阅读','左边读 Markdown 手记，右边展开 JSON 数据。两种格式各自保留适合阅读的排版。','左侧是排版后的海岸观察手记，右侧是同一份观测的 JSON 数据'],
+  epub:['读到哪一章，记到哪一章','调到舒服的字号，按 ⌘B 加书签。下次打开这本书，从上次读到的地方继续。','图文 EPUB 电子书的章节与跨河插画'],
   ocr:['把图片上的字复制出来','翻到多页 TIFF 中需要的那一页，在 Mac 本机识别文字。复制前可以对照原图校正。','多页 TIFF 的图像和识别结果'],
-  night:['夜里读，保留对照视野','在设置里选择深色外观，也可以跟随系统切换。文档和数据仍能并排看。','深色外观中的 Markdown 手记与 JSON 原始记录']
+  night:['夜里也能舒适阅读','从文档切换到代码，深色外观始终一致。也可以让阅岬跟随 Mac 的外观设置。','深色外观中的 Markdown 手记与 JSON 原始记录']
 };
 const buttons = Array.from(document.querySelectorAll('[data-scene]'));
 const frame=document.querySelector('.screen'), picture=frame.querySelector('img'), dialog=document.querySelector('dialog');
@@ -40,7 +40,11 @@ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 const rows=Array.from(document.querySelectorAll('dl>div'));
 document.querySelector('#filter').addEventListener('input',event=>{
   const value=event.target.value.trim().toLowerCase().replace(/^\./,'');
-  rows.forEach(row=>{row.hidden=!(row.dataset.keys+' '+row.querySelector('dt').textContent.toLowerCase()).includes(value)});
+  const exact = value && rows.some(row => row.dataset.keys.split(' ').includes(value));
+  rows.forEach(row=>{
+    const keys = row.dataset.keys.split(' ');
+    row.hidden = exact ? !keys.includes(value) : !(row.dataset.keys+' '+row.querySelector('dt').textContent.toLowerCase()).includes(value);
+  });
   document.querySelector('#noresult').hidden=rows.some(row=>!row.hidden);
 });
 function revealDetails(){

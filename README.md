@@ -5,8 +5,10 @@
 <h1 align="center">PageCape · 阅岬</h1>
 
 <p align="center">
-  在 Mac 上免费阅读和对照多种格式的本地文件。适用于 macOS 15 或更高版本。<br>
+  <strong>一个应用，读遍常用文件。</strong><br>
+  免费的 Mac 文件阅读器，适用于 macOS 15 或更高版本。<br>
   <a href="https://luojin666.github.io/PageCape/">访问官网</a> ·
+  <a href="https://luojin666.github.io/PageCape/#formats">查询支持格式</a> ·
   <a href="https://github.com/luojin666/PageCape/releases">查看发布记录</a> ·
   <a href="https://github.com/luojin666/PageCape/issues">参与反馈</a>
 </p>
@@ -17,16 +19,24 @@
 
 4.2.0 首发提供 ZIP。应用内更新需要 DMG，因此「检查更新」可能提示没有适用的安装包。你可以正常阅读，无需重装。请到 [GitHub Releases](https://github.com/luojin666/PageCape/releases) 查看最新版本。
 
-![左侧阅读海岸观察手记，右侧高亮对应的 JSON 观测记录](docs/assets/reference.png)
+## 一个文件夹，多种阅读方式
 
-*图中的观测资料均为虚构示例。点击手记里的满潮记录链接，右侧就会高亮 JSON 第 13 至 19 行，方便核对 2.16 米的水位读数。*
+把文件夹拖进阅岬，选中文件后按空格预览，用方向键逐份浏览。文档、表格、电子书和图片可以同时打开，切换文件时不用换应用。
 
-## 从文件夹开始阅读
+![阅岬的文件总览同时展示 Markdown 简报、CSV 表格、JSON 数据和文本日志](docs/assets/overview.png)
 
-- **快速预览**　在侧栏选中文件，按空格预览，用上下键切换。按回车打开，按 Esc 退出预览。
-- **对照原文**　从 Markdown 链接跳到另一份文件的指定行或页面。两张图片可以拖动分界线对比细节。
-- **查找数据**　展开 JSON 字段，逐行查看 JSONL，筛选 CSV 和 Excel 表格，复制单元格内容。
-- **连续阅读**　用双页模式看 PDF，在 EPUB 中搜索全书，给当前页或章节加书签。
+| 文件类型 | 在阅岬里可以做什么 |
+| --- | --- |
+| PDF、Word、PowerPoint | 双页阅读 PDF，切换 Word 正文与版式，查看幻灯片和演讲者备注 |
+| Excel、CSV、TSV | 切换工作表，筛选、排序和复制单元格 |
+| EPUB、CBZ | 按章节阅读、搜索全书、添加书签，逐页翻漫画 |
+| 照片、动图、扫描件 | 缩放、旋转、逐帧查看，在本机识别并复制图片文字 |
+| Markdown、文本、代码 | 阅读排版后的文稿、查看源码、分段打开长日志 |
+| JSON、JSONL、Plist、HTML | 展开数据层级、逐条查看记录、预览静态网页 |
+| ZIP、JAR、WHL | 浏览目录，预览压缩包中支持的文件 |
+| MP4、MOV、MP3 等 | 播放本地音视频，查看时长、调整速度 |
+
+[查看完整格式说明](https://luojin666.github.io/PageCape/#formats) · [查看阅读实景](https://luojin666.github.io/PageCape/#scenes)
 
 ## 常用快捷键
 
